@@ -25,7 +25,7 @@ Pour faire une présentation sur le test en production, choisissez un des sujets
 
 [concept] capture and replay
 - Nom: Aness Lakhdar Azzouz
-- Présentation:
+- Présentation: https://ans1008.github.io/capture-and-replay/
 
 [concept] Feature Flags (dark launching et progressive rollout)
 - Nom: Phuong Anh Tran
