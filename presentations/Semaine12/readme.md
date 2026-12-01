@@ -29,7 +29,7 @@ Pour faire une présentation sur le test en production, choisissez un des sujets
 
 [concept] Feature Flags (dark launching et progressive rollout)
 - Nom: Phuong Anh Tran
-- Présentation:
+- Présentation: https://docs.google.com/presentation/d/13xxbG1iJvfvoioBQLoHzSO7yRaBeVmgVghCppHTlO00/edit?usp=sharing
 
 [concept] Agents IA autonomes pour la fiabilité en production 
 - Nom: Maha Amhaouch
