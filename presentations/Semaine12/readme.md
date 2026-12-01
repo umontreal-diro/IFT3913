@@ -12,7 +12,7 @@ Pour faire une présentation sur le test en production, choisissez un des sujets
 
 [concept] canary testing
 - Nom: Zouhair El Yani
-- Présentation:
+- Présentation: https://docs.google.com/presentation/d/1rxJIztV3ySbtNdIL2Qpwujh-0Et0v8qItfiVLEjsqew/edit?usp=sharing
 
 [concept] tester la performance
 - Nom: chris alex belanov ndabihawenimana
