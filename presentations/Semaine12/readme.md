@@ -16,7 +16,7 @@ Pour faire une présentation sur le test en production, choisissez un des sujets
 
 [concept] tester la performance
 - Nom: chris alex belanov ndabihawenimana
-- Présentation: https://github.com/user-attachments/files/35648997/Tester.la.performance.en.production.3.pptx
+- Présentation: https://docs.google.com/presentation/d/1uANqE0V8SJoMlRXhyFq2Vr3jaBI53yio4rNQGPLLNFM/edit?usp=sharing
 
 
 [concept] test de pénétration
