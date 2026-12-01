@@ -4,7 +4,7 @@ Pour faire une présentation sur le test en production, choisissez un des sujets
 
 [concept] chaos engineering
 - Nom: Luc Brennan
-- Présentation:
+- Présentation: https://docs.google.com/presentation/d/1rbulouI20OAAo0lLFFF3xThBKxgP_2IQf9PV2aRRWuo/edit?usp=sharing
 
 [concept] injections de fautes
 - Nom: Aya Elbroumi
