@@ -21,7 +21,7 @@ Pour faire une présentation sur le test en production, choisissez un des sujets
 
 [concept] test de pénétration
 - Nom: Tionohoue Lucas
-- Présentation:
+- Présentation:https://docs.google.com/presentation/d/1u8Tx7fH5QjUmlpIAMXgul4vlvCXsTSil/edit?usp=sharing&ouid=115177936915506973580&rtpof=true&sd=true
 
 [concept] capture and replay
 - Nom: Aness Lakhdar Azzouz
