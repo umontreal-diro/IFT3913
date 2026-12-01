@@ -45,4 +45,4 @@ Pour faire une présentation sur le test en production, choisissez un des sujets
 
 [démo]  Shadow Testing en production
 - Nom: Souha Cherihane Wahbi
-- Présentation:
+- Présentation: https://docs.google.com/presentation/d/1rZzRlSdVaOKuFf323k5tfeB8PL_HUhjdqqBaTBp2s6g/edit?slide=id.p1#slide=id.p1
