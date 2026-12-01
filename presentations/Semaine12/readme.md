@@ -8,7 +8,7 @@ Pour faire une présentation sur le test en production, choisissez un des sujets
 
 [concept] injections de fautes
 - Nom: Aya Elbroumi
-- Présentation:
+- Présentation: https://docs.google.com/presentation/d/1jv23gWelxSAEqP69Yc-Jbs3NCaMWQdkJ-cLwDEWINJ8/edit?usp=sharing
 
 [concept] canary testing
 - Nom: Zouhair El Yani
