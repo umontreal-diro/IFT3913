@@ -33,7 +33,7 @@ Pour faire une présentation sur le test en production, choisissez un des sujets
 
 [concept] Agents IA autonomes pour la fiabilité en production 
 - Nom: Maha Amhaouch
-- Présentation: https://drive.google.com/file/d/1b5BKypANnSj6o33_C475kBxXBxOUkjzx/view?usp=sharing 
+- Présentation:
 
 [demo] [opentelemetry](https://opentelemetry.io/) pour l'observabilité en production
 - Nom: Hung Nguyen
@@ -45,4 +45,4 @@ Pour faire une présentation sur le test en production, choisissez un des sujets
 
 [démo]  Shadow Testing en production
 - Nom: Souha Cherihane Wahbi
-- Présentation:
+- Présentation: https://docs.google.com/presentation/d/1rZzRlSdVaOKuFf323k5tfeB8PL_HUhjdqqBaTBp2s6g/edit?slide=id.p14#slide=id.p14
