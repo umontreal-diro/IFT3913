@@ -1,4 +1,4 @@
-mise à jour: 26.12.10
+mise à jour: 26.12.11
 
 
 # Inscriptions tâche 1:
